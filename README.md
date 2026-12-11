@@ -58,7 +58,3 @@ python3 drop_extract.py file.rar   # start with files queued
 - Double-click a finished item to open its folder.
 - Right-click or use **⋯** on an item to change its destination, extract it next, retry it, or see why it failed.
 - Settings (destination and toggles) are remembered between launches.
-
-## License
-
-[MIT](LICENSE)

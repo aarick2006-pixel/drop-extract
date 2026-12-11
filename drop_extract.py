@@ -3,7 +3,6 @@
 Drop Extract - drop zips, rars, 7z and more into the window; they queue up
 and extract one by one into the folder you pick. Uses 7-Zip in the background.
 
-License: MIT
 """
 import os
 import re
